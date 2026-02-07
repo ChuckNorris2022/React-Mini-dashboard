@@ -39,7 +39,7 @@ function SettingsPage() {
 								</label>
 								<input
 									type="text"
-									defaultValue="Asilbek"
+									defaultValue="Muhammadjon"
 									className="w-full p-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none transition-all"
 								/>
 							</div>
@@ -49,7 +49,7 @@ function SettingsPage() {
 								</label>
 								<input
 									type="text"
-									defaultValue="Amonov"
+									defaultValue="Otabekov"
 									className="w-full p-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none transition-all"
 								/>
 							</div>
